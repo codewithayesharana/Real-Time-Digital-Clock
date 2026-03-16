@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ 
+    body{
+         height:100vh;
+        display:flex;
+         justify-content:center;
+        align-items:center;
+         flex-direction:column;
+        background:#1e1e1e;
+        font-family:Arial;
+        color:white;
+    }
+
+    h1{
+        font-size: 35px;
+        margin-bottom:20px;
+    }
+
+    #clock{
+        font-size:70px;
+        padding:25px 50px;
+        background:#333;
+        border-radius:10px;
+        border:8px solid #008799;
+        box-shadow:0 0 15px #008799;
+        letter-spacing:3px;
+        
+    }
+
+</style>
+
+
+</head>
+<body>
+
+    <h1>Digital Clock</h1>
+
+    <div id="clock"></div>
+
+<script>
+
+    function showTime(){
+
+        let time = new Date();
+        let h = time.getHours();
+        let m = time.getMinutes();
+        let s = time.getSeconds();
+    
+      document.getElementById("clock").innerHTML =
+
+        h + ":" + m + ":" + s;
+
+        }
+        
+         
+        setInterval(showTime,1000);
+   
+
+   
+</script>
+
+
+
+</body>
+</html>
